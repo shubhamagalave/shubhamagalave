@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubham</h1>
-<h3 align="center">A passionate frontend developeAspiring AI & Machine Learning Engineer | Pursuing a Minor in Generative AI & Machine Learning through IIT Patna & Intellipaat Program.</h3>
+<h3 align="center">Aspiring AI & Machine Learning Engineer | Pursuing a Minor in Generative AI & Machine Learning through IIT Patna & Intellipaat Program.</h3>
 
 - 👨‍💻 All of my projects are available at [https://github.com/shubhamagalave](https://github.com/shubhamagalave)
 
